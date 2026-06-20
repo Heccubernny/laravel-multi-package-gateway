@@ -1,0 +1,34 @@
+{
+    "name": "payment-gateway/laravel-multi-payment-gateway",
+    "description": "A Laravel package that acts as a multiple payment gateway API package, supporting Monnify, Stripe, Paystack, XpressPay, Upperlink, and Flutterwave.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Ikubanni Paul (Heccubernny)",
+            "email": "ikubannipaul@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^7.3|^8.0",
+        "illuminate/support": "^8.0|^9.0|^10.0|^11.0",
+        "guzzlehttp/guzzle": "^7.0.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "PaymentGateway\\MultiPayment\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "PaymentGateway\\MultiPayment\\PaymentGatewayServiceProvider"
+            ],
+            "aliases": {
+                "PaymentGateway": "PaymentGateway\\MultiPayment\\Facades\\PaymentGateway"
+            }
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
