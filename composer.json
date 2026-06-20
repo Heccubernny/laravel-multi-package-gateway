@@ -1,5 +1,5 @@
 {
-    "name": "payment-gateway/laravel-multi-payment-gateway",
+    "name": "heccubernny/laravel-multi-payment-gateway",
     "description": "A Laravel package that acts as a multiple payment gateway API package, supporting Monnify, Stripe, Paystack, XpressPay, Upperlink, and Flutterwave.",
     "type": "library",
     "license": "MIT",
